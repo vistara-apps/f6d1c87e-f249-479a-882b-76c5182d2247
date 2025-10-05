@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "X Layer YieldPilot",
+    "subtitle": "Built with Zara",
+    "description": "X Layer YieldPilot is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://f6d1c87e-f249-479a-882b-76c5182d2247.vercel.app",
+    "splashImageUrl": "https://f6d1c87e-f249-479a-882b-76c5182d2247.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://f6d1c87e-f249-479a-882b-76c5182d2247.vercel.app/image.png",
+    "tagline": "X Layer YieldPilot",
+    "screenshotUrls": [
+      "https://f6d1c87e-f249-479a-882b-76c5182d2247.vercel.app/screenshot.png",
+      "https://f6d1c87e-f249-479a-882b-76c5182d2247.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://f6d1c87e-f249-479a-882b-76c5182d2247.vercel.app/api/webhook"
+  }
+}

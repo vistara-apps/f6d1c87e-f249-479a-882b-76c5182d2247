@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "projectId": "f6d1c87e-f249-479a-882b-76c5182d2247",
+  "projectType": "nextjs",
+  "framework": "nextjs",
+  "packageManager": "npm",
+  "processes": [
+    {
+      "processType": "web",
+      "command": "npm start",
+      "description": "Main application process"
+    },
+    {
+      "processType": "build",
+      "command": "npm run build",
+      "description": "Build process"
+    }
+  ],
+  "environment": {
+    "PROJECT_ID": "f6d1c87e-f249-479a-882b-76c5182d2247",
+    "NODE_ENV": "production"
+  },
+  "deployment": {
+    "strategy": "vercel",
+    "buildCommand": "npm run build",
+    "startCommand": "npm start",
+    "installCommand": "npm install"
+  },
+  "metadata": {
+    "createdAt": "2025-10-05T12:46:41.197Z",
+    "updatedAt": "2025-10-05T12:46:41.197Z",
+    "generatedBy": "zara-llm",
+    "version": "1.0.0"
+  }
+}

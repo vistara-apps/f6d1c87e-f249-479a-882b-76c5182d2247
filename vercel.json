@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "functions": {},
+  "env": {
+    "PROJECT_ID": "f6d1c87e-f249-479a-882b-76c5182d2247",
+    "NODE_ENV": "production"
+  }
+}
